@@ -7,7 +7,7 @@
 This code takes the nvb_cybersecurity_incidents.csv file provided and analyzes it to answer two questions: Which attack types most frequently lead to data loss, and what is the most vulnerable system? To find the answer, my code creates two different graphs (and two more just for fun which I will get to).
 
 - The first graph maps each attack type to the percent chance that it will lead to data loss.
-- The second graph maps all attacks across all systems to their chance of resulting in data-loss
+- The second graph maps all attacks across all systems to their chance of resulting in data-los
 
 - The third graph, just for fun, maps all attacks across all *departments* to their chance of resulting in data-loss.
 - The fourth is the most complicated, and took a lot of research to get down. It is a grouped bargraph that maps each attack type to the frequency of each severity ranking.
